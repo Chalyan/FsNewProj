@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="FsNewProj">
+    <resource name="FSharpSignatureData.FsNewProj" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.FsNewProj" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.FsNewProj" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.FsNewProj" action="remove"></resource>
+    <resource name="FSharpOptimizationData.FsNewProj" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.FsNewProj" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.FsNewProj" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.FsNewProj" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.FsNewProj" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.FsNewProj" action="remove"></resource>
+  </assembly>
+</linker>

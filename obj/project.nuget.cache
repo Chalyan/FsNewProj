@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "2gwdkRS38tw=",
+  "success": true,
+  "projectFilePath": "/Users/gchalyan/Documents/FsNewProj/FsNewProj.fsproj",
+  "expectedPackageFiles": [
+    "/Users/gchalyan/.nuget/packages/fsharp.core/10.0.101/fsharp.core.10.0.101.nupkg.sha512"
+  ],
+  "logs": []
+}
